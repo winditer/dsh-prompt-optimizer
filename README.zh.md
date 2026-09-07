@@ -40,6 +40,16 @@ DSH 输入框 prompt 优化插件：无需选中任何内容，直接输入草�
 
 > Bundle 入口（`id: prompt-optimizer`）由本包的 `cordis.patch.yml` 自声明，无需手工补丁文件。
 
+### 从 GitHub 安装（推荐）
+
+按仓库身份安装，市场即可唯一匹配到 `winditer/dsh-prompt-optimizer`（npm 上有多个互不相关的插件共用 `dsh-prompt-optimizer` 这个名字；裸 npm 安装会让 dshmarket 无法区分，Installed 页不显示 GitHub 链接与描述）：
+
+```sh
+dsh plugin --profile desktop add github:winditer/dsh-prompt-optimizer
+```
+
+Web profile 用 `--profile web`。安装后重启 DSH（完全退出再打开），输入栏右侧会出现 ✨ 按钮。
+
 ### 从 npm 安装
 
 ```sh
@@ -47,6 +57,8 @@ dsh plugin --profile desktop add dsh-prompt-optimizer
 ```
 
 Web profile 用 `--profile web`。安装后重启 DSH（完全退出再打开），输入栏右侧会出现 ✨ 按钮。
+
+> ⚠️ npm 名 `dsh-prompt-optimizer` 被多个互不相关的插件共用。由于 spec 不带仓库身份，dshmarket 无法区分同名条目，Installed 页不显示 GitHub 链接与描述。推荐使用上面的 `github:` 安装方式。
 
 ### 源码开发方式
 
