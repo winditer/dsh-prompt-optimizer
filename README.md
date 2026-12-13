@@ -32,7 +32,7 @@ One-click prompt polishing for the DSH composer: select nothing, just type a dra
 
 ## Requirements
 
-- [DSH](https://github.com/deepseek-ai/deepseek-harness) with a `web` or `desktop` profile
+- [DSH](https://github.com/deepseek-ai/deepseek-harness) `0.3.0-rc.1` or newer (`engines.dsh: ^0.3.0-rc.1` in `package.json`; older releases refuse to load this plugin), with a `web` or `desktop` profile
 - Node.js `^22.19.0` or `>=24.0.0` (only needed to build from source)
 - [pnpm](https://pnpm.io) is recommended when installing into a profile
 

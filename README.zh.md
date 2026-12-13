@@ -32,7 +32,7 @@ DSH 输入框 prompt 优化插件：无需选中任何内容，直接输入草�
 
 ## 环境要求
 
-- [DSH](https://github.com/deepseek-ai/deepseek-harness)，`web` 或 `desktop` profile
+- [DSH](https://github.com/deepseek-ai/deepseek-harness) `0.3.0-rc.1` 及以上（`package.json` 的 `engines.dsh: ^0.3.0-rc.1`，低于该版本的 DSH 会拒绝加载），`web` 或 `desktop` profile
 - Node.js `^22.19.0` 或 `>=24.0.0`（仅源码构建需要）
 - 装入 profile 时推荐 [pnpm](https://pnpm.io)
 
